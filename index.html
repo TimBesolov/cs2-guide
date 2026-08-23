@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CS2: Полное руководство игрока — от новичка до профи</title>
-<meta name="description" content="CS2 Guide — PDF-гайд от Silver до Global: настройки, механика стрельбы, гранаты, роли, экономика раунда и IGL-решения. Один документ, три уровня подготовки. Мгновенная выдача.">
+<meta name="description" content="CS2 Guide — PDF-гайд от Silver до Global: настройки, механика стрельбы, гранаты, роли, экономика раунда и IGL-решения + бесплатные сервера для практики. Один документ, три уровня подготовки. Мгновенная выдача.">
 <meta name="theme-color" content="#0a0f0c">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CS2 Guide — от Silver до Global по плану">
-<meta property="og:description" content="Один PDF вместо десятков разрозненных видео: настройки, механика, гранаты, роли, экономика и IGL-решения.">
+<meta property="og:description" content="Один PDF вместо десятков разрозненных видео: механика, гранаты, экономика, IGL — плюс список серверов для практики.">
 <!-- Добавьте preview.jpg в корень и раскомментируйте:
 <meta property="og:image" content="https://raw.githubusercontent.com/TimBesolov/cs2-guide/main/preview.jpg">
 -->
@@ -30,7 +30,12 @@
 <div class="wrap">
   <header class="topbar">
     <div class="brand"><span class="sq"></span><b>CS2 GUIDE</b><span>/ полное руководство</span></div>
-    <div class="price-pill mono">990 ₽ · PDF</div>
+    <nav class="topnav" aria-label="Разделы страницы">
+      <a href="#inside">Содержание</a>
+      <a href="#practice">Практика</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a href="#buy" class="price-pill mono" data-track="nav_buy">990 ₽ · Купить</a>
   </header>
 
   <main>
@@ -42,8 +47,14 @@
         <p class="hero-sub">Один документ вместо десятков разрозненных видео: настройки, механика стрельбы, гранаты, роли в команде, экономика раунда и IGL-решения — с чёткими разделами под ваш текущий ранг.</p>
         <div class="hero-ctas">
           <a href="#buy" class="btn btn-primary" data-track="cta_hero_buy">Купить гайд <span class="price mono">· 990 ₽</span></a>
-          <span class="hero-note">PDF · мгновенная выдача после оплаты</span>
+          <a href="#practice" class="btn btn-ghost" data-track="cta_hero_practice">Сервера для практики — бесплатно</a>
         </div>
+        <ul class="hero-points mono">
+          <li>1 документ — 3 уровня подготовки</li>
+          <li>Мгновенная выдача на почту</li>
+          <li>Обновления версии — бесплатно</li>
+          <li>Оплата картой или СБП</li>
+        </ul>
       </div>
       <div class="radar-wrap reveal" style="--rd:1" aria-hidden="true">
         <div class="radar-sweep"></div>
@@ -57,8 +68,37 @@
       </div>
     </section>
 
+    <!-- WHY: comparison -->
+    <section aria-label="Почему один документ">
+      <div class="sec-head reveal">
+        <div class="eyebrow">// ПОЧЕМУ ТАК</div>
+        <h2 class="section-title">Один документ вместо сотни видео</h2>
+        <p class="section-sub">Видео бесплатны — и именно поэтому они не складываются в систему. Разница становится видна после первой же недели тренировок.</p>
+      </div>
+      <div class="versus reveal">
+        <div class="versus-col versus-bad">
+          <div class="versus-head mono">// ЮТУБ ВРАЗНОБОЙ</div>
+          <ul>
+            <li>Советы противоречат друг другу: у каждого автора свой опыт и свой ранг</li>
+            <li>Одно и то же пересказывается из ролика в ролик — воды больше, чем действий</li>
+            <li>Непонятно, какие из советов подходят именно вашему рангу</li>
+            <li>Нет плана: сегодня посмотрели — через неделю забыли</li>
+          </ul>
+        </div>
+        <div class="versus-col versus-good">
+          <div class="versus-head mono">// CS2 GUIDE · 990 ₽</div>
+          <ul>
+            <li>Одна система: от настроек и отдачи до экономики и решений IGL</li>
+            <li>Только действия: ~10 страниц без «вступлений по десять минут»</li>
+            <li>Три части под ваш ранг — читаете то, что нужно именно сейчас</li>
+            <li>План + сервера для практики: что тренировать и где</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- WHAT'S INSIDE -->
-    <section>
+    <section id="inside">
       <div class="sec-head reveal">
         <div class="eyebrow">// СОДЕРЖАНИЕ</div>
         <h2 class="section-title">Три части — один документ</h2>
@@ -159,12 +199,84 @@
       </div>
     </section>
 
+    <!-- PRACTICE SERVERS -->
+    <section id="practice">
+      <div class="sec-head reveal">
+        <div class="eyebrow">// ПРАКТИКА · БЕСПЛАТНО</div>
+        <h2 class="section-title">Сервера для практики</h2>
+        <p class="section-sub">Гайд даёт план, а навык ставится на сервере. Вот открытые сервера комьюнити под разделы гайда: отдача и контрстрейф (Часть I), дуэли и роли (Часть II), ретейки и коллы. Начните с 15–20 минут разминки перед рейтингом. Подключение — по кнопке или через консоль: <span class="mono">connect IP:порт</span>.</p>
+      </div>
+      <div class="srv-grid">
+        <div class="srv-card reveal" style="--rd:0">
+          <div class="srv-top"><span class="srv-mode">DM · FFA</span><span class="srv-net mono">CYBERSHOKE</span></div>
+          <h3 class="srv-name">DM | FFA #50 [RU]</h3>
+          <p class="srv-desc">Разогрев перед матчем: контрстрейф и контроль отдачи из Части I — против живых целей, а не ботов.</p>
+          <div class="srv-foot">
+            <span class="srv-map mono">de_mirage</span>
+            <a class="btn btn-primary srv-go" href="steam://connect/46.174.52.109:27047" data-track="srv_dm50">Играть</a>
+          </div>
+          <button class="srv-copy mono" type="button" data-copy="connect 46.174.52.109:27047" data-track="srv_dm50_copy" aria-label="Скопировать адрес сервера DM | FFA #50">connect 46.174.52.109:27047</button>
+        </div>
+        <div class="srv-card reveal" style="--rd:1">
+          <div class="srv-top"><span class="srv-mode">HS-DM</span><span class="srv-net mono">CYBERSHOKE</span></div>
+          <h3 class="srv-name">HS-DM — только в голову</h3>
+          <p class="srv-desc">Дисциплина прицела на уровне глаз: самый быстрый способ исправить «стрельбу в корпус» из Части I.3.</p>
+          <div class="srv-foot">
+            <span class="srv-map mono">сеть Cybershoke</span>
+            <a class="btn btn-primary srv-go" href="steam://connect/5.9.66.207:27045" data-track="srv_hs">Играть</a>
+          </div>
+          <button class="srv-copy mono" type="button" data-copy="connect 5.9.66.207:27045" data-track="srv_hs_copy" aria-label="Скопировать адрес сервера HS-DM">connect 5.9.66.207:27045</button>
+        </div>
+        <div class="srv-card reveal" style="--rd:2">
+          <div class="srv-top"><span class="srv-mode">PISTOL DM</span><span class="srv-net mono">CYBERSHOKE</span></div>
+          <h3 class="srv-name">PISTOL-DM</h3>
+          <p class="srv-desc">Пистолетные раунды решают экономику старта (Часть I.5) — тренируйте их отдельно от винтовок.</p>
+          <div class="srv-foot">
+            <span class="srv-map mono">сеть Cybershoke</span>
+            <a class="btn btn-primary srv-go" href="steam://connect/5.9.66.207:27050" data-track="srv_pistol">Играть</a>
+          </div>
+          <button class="srv-copy mono" type="button" data-copy="connect 5.9.66.207:27050" data-track="srv_pistol_copy" aria-label="Скопировать адрес сервера PISTOL-DM">connect 5.9.66.207:27050</button>
+        </div>
+        <div class="srv-card reveal" style="--rd:0">
+          <div class="srv-top"><span class="srv-mode">AWP DM</span><span class="srv-net mono">CYBERSHOKE</span></div>
+          <h3 class="srv-name">AWP-DM</h3>
+          <p class="srv-desc">Отработка роли AWP из Части II: флик, репик и удержание углов в непрерывном темпе.</p>
+          <div class="srv-foot">
+            <span class="srv-map mono">сеть Cybershoke</span>
+            <a class="btn btn-primary srv-go" href="steam://connect/5.9.66.207:27053" data-track="srv_awp">Играть</a>
+          </div>
+          <button class="srv-copy mono" type="button" data-copy="connect 5.9.66.207:27053" data-track="srv_awp_copy" aria-label="Скопировать адрес сервера AWP-DM">connect 5.9.66.207:27053</button>
+        </div>
+        <div class="srv-card reveal" style="--rd:1">
+          <div class="srv-top"><span class="srv-mode">RETAKE</span><span class="srv-net mono">CYBERSHOKE</span></div>
+          <h3 class="srv-name">RETAKE [RU]</h3>
+          <p class="srv-desc">Сценарии после установки бомбы: тайминги, коллы и размен — как матч, только без первых 90 секунд.</p>
+          <div class="srv-foot">
+            <span class="srv-map mono">сеть Cybershoke</span>
+            <a class="btn btn-primary srv-go" href="steam://connect/46.174.49.247:27043" data-track="srv_retake">Играть</a>
+          </div>
+          <button class="srv-copy mono" type="button" data-copy="connect 46.174.49.247:27043" data-track="srv_retake_copy" aria-label="Скопировать адрес сервера RETAKE">connect 46.174.49.247:27043</button>
+        </div>
+        <div class="srv-card reveal" style="--rd:2">
+          <div class="srv-top"><span class="srv-mode">FFA-DM · EU</span><span class="srv-net mono">WARMUPSERVER</span></div>
+          <h3 class="srv-name">FFA-DM MultiCFG [EU]</h3>
+          <p class="srv-desc">Европейская сеть со сменой оружия: стабильный пинг из ЕС и разнобой целей, как в реальном матче.</p>
+          <div class="srv-foot">
+            <span class="srv-map mono">de_mirage</span>
+            <a class="btn btn-primary srv-go" href="steam://connect/94.199.215.74:28715" data-track="srv_warmup">Играть</a>
+          </div>
+          <button class="srv-copy mono" type="button" data-copy="connect 94.199.215.74:28715" data-track="srv_warmup_copy" aria-label="Скопировать адрес сервера FFA-DM EU">connect 94.199.215.74:28715</button>
+        </div>
+      </div>
+      <p class="srv-note mono reveal">Адреса взяты из открытых мониторингов и проверены в августе 2026. Сервера комьюнити бесплатны и не связаны с Valve. Если какой-то адрес не отвечает — актуальный список: <a href="https://cybershoke.net/cs2" rel="noopener">cybershoke.net</a> или поиск во внутриигровом браузере серверов.</p>
+    </section>
+
     <!-- BUY -->
     <section id="buy">
       <div class="sec-head reveal">
         <div class="eyebrow">// ОФОРМЛЕНИЕ</div>
         <h2 class="section-title">Купить гайд</h2>
-        <p class="section-sub">Оплата картой или СБП через Продамус. Файл приходит на почту сразу после оплаты.</p>
+        <p class="section-sub">Оплата картой или СБП через Продамус. 990 ₽ — дешевле одного занятия с тренером, а система остаётся у вас навсегда.</p>
       </div>
 
       <div class="buy-panel reveal">
@@ -200,7 +312,7 @@
     </section>
 
     <!-- FAQ -->
-    <section>
+    <section id="faq">
       <div class="sec-head reveal">
         <div class="eyebrow">// ВОПРОСЫ</div>
         <h2 class="section-title">Коротко о важном</h2>
@@ -215,9 +327,25 @@
           <div class="faq-a">Да — читайте сразу Часть II и III. Часть I можно использовать как проверку базы или пропустить.</div>
         </div>
         <div class="faq-item reveal">
+          <div class="faq-q">Сервера из раздела «Практика» — это часть гайда?</div>
+          <div class="faq-a">Это бесплатные открытые сервера комьюнити (Cybershoke, WarmupServer) — играйте на них без покупки. В самом гайде расписано, что именно и в каком порядке тренировать на каждом типе сервера.</div>
+        </div>
+        <div class="faq-item reveal">
           <div class="faq-q">Это разовая покупка или подписка?</div>
           <div class="faq-a">Разовая оплата. Файл остаётся у вас навсегда, обновления версии — бесплатно.</div>
         </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final" aria-label="Финальное предложение">
+      <div class="final-panel reveal">
+        <div class="final-copy">
+          <div class="eyebrow">// ПОСЛЕДНИЙ ШАГ</div>
+          <h2 class="section-title">Сегодня вечером у вас уже будет план</h2>
+          <p class="section-sub">PDF приходит на почту сразу после оплаты. Начните с Части I: настройка и первая разминка на DM-сервере займут один вечер.</p>
+        </div>
+        <a href="#buy" class="btn btn-primary" data-track="cta_final_buy">Купить гайд · 990 ₽</a>
       </div>
     </section>
   </main>
