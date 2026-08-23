@@ -1,0 +1,9 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Dev
+node_modules/
+*.log
+.env
+.env.*
